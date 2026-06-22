@@ -1,5 +1,5 @@
 import { configureStore } from "@reduxjs/toolkit";
-import { dataReducer } from "./dataSlice";
+import {dataReducer} from "../features/productSlice";
 
 export default configureStore({
   reducer: {

@@ -1,0 +1,49 @@
+.aboutPage{
+  display:flex;
+  justify-content: space-between;
+  padding: 50px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.image{
+  background-color: #c3d3da;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+}
+.image img{
+  width: 80%;
+}
+.reviews{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  width: 100%;
+}
+
+.review{
+  background-color: #c3d3da;
+  border-radius: 14px;
+  padding: 10px;
+  width: calc((100% - 60px) / 3);
+}
+
+.date, .userName, .email{
+  font-size: 13px;
+  font-style: italic;
+  color: #494949;
+}
+
+.comment{
+  padding: 12px 0;
+}
+
+.image, .productInfo{
+  width:48%;
+}
+
+.productInfo p{
+  margin-bottom: 6px;
+}
